@@ -22,10 +22,10 @@ metadata:
 spec:
   tls:
     - hosts:
-        - haproxy-openmanager.example.com
-      secretName: haproxy-openmanager-tls
+        - haproxy-openmanager.vizyoneks.com.tr
+      secretName: vizyoneks-tls-secret
   rules:
-    - host: haproxy-openmanager.example.com
+    - host: haproxy-openmanager.vizyoneks.com.tr
       http:
         paths:
           # Frontend React App (served through nginx)
@@ -71,10 +71,10 @@ metadata:
 spec:
   tls:
     - hosts:
-        - api.haproxy-openmanager.example.com
-      secretName: haproxy-openmanager-tls
+        - api.haproxy-open-manager.vizyoneks.com.tr
+      secretName: vizyoneks-tls-secret
   rules:
-    - host: api.haproxy-openmanager.example.com
+    - host: api.haproxy-open-manager.vizyoneks.com.tr
       http:
         paths:
           # Direct backend API access  
@@ -122,10 +122,10 @@ metadata:
 spec:
   tls:
     - hosts:
-        - frontend.haproxy-openmanager.example.com
-      secretName: haproxy-openmanager-tls
+        - frontend.haproxy-open-manager.vizyoneks.com.tr
+      secretName: vizyoneks-tls-secret
   rules:
-    - host: frontend.haproxy-openmanager.example.com
+    - host: frontend.haproxy-open-manager.vizyoneks.com.tr
       http:
         paths:
           # Frontend React App direct access

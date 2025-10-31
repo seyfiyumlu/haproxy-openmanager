@@ -13,7 +13,6 @@ spec:
   resources:
     requests:
       storage: 10Gi
-  storageClassName: ibm02-csi-rwo-storageclass
 ---
 apiVersion: v1
 kind: PersistentVolumeClaim
@@ -29,4 +28,3 @@ spec:
   resources:
     requests:
       storage: 10Gi
-  storageClassName: ibm02-csi-rwo-storageclass

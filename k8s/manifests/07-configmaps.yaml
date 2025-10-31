@@ -12,8 +12,8 @@ metadata:
 data:
   DATABASE_URL: 'postgresql://haproxy_user:haproxy_pass@postgres:5432/haproxy_openmanager'
   REDIS_URL: 'redis://redis:6379'
-  PUBLIC_URL: 'https://haproxy-openmanager.example.com'
-  MANAGEMENT_BASE_URL: 'https://haproxy-openmanager.example.com'
+  PUBLIC_URL: 'https://haproxy-openmanager.vizyoneks.com.tr'
+  MANAGEMENT_BASE_URL: 'https://haproxy-openmanager.vizyoneks.com.tr'
 
 ---
 apiVersion: v1

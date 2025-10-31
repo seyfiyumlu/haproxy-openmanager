@@ -19,10 +19,12 @@ spec:
         app: haproxy-openmanager
         component: frontend
     spec:
+      imagePullSecrets:
+      - name: regcred
       serviceAccountName: haproxy-openmanager-frontend
       containers:
       - name: frontend
-        image: haproxy-openmanager-frontend:latest # Build and push your image to a registry
+        image: myartifactory.vizyoneks.com.tr/vizyoneks-docker/haproxy/haproxy-openmanager-frontend # Build and push your image to a registry
         ports:
         - containerPort: 3000
           name: http

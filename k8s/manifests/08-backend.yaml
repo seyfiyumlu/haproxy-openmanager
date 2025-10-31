@@ -19,6 +19,8 @@ spec:
         app: haproxy-openmanager
         component: backend
     spec:
+      imagePullSecrets:
+      - name: regcred
       serviceAccountName: haproxy-openmanager-backend
       initContainers:
       - name: wait-for-postgres
@@ -36,7 +38,7 @@ spec:
             name: postgres-secret
       containers:
       - name: backend
-        image: haproxy-openmanager-backend:latest  # Build and push your image to a registry
+        image: myartifactory.vizyoneks.com.tr/vizyoneks-docker/haproxy/haproxy-openmanager-backend:latest  # Build and push your image to a registry
         ports:
         - containerPort: 8000
           name: http

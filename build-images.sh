@@ -5,6 +5,13 @@
 
 set -e
 
+ENV_FILE=".env"
+
+if [ -f "$ENV_FILE" ]; then
+    echo "Değişkenler $ENV_FILE dosyasından yükleniyor..."
+    source "$ENV_FILE"
+fi
+
 echo "🐳 Building HAProxy OpenManager Docker Images for OpenShift"
 
 # Color codes for output
